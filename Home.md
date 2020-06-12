@@ -20,6 +20,7 @@ Valentina: also schedule (code) review events
 **Kunal report:**
 * [Colab workbook 1](https://colab.research.google.com/drive/1j7Ny4donGSVb9W8yKasYbO1eCzZOiNx-?usp=sharing)
 * [Colab workbook 2](https://colab.research.google.com/drive/17NjCAELO_IFDFZnXzbOrTB7jezPTvAJC?usp=sharing)
+* [Colab workbook 3](https://colab.research.google.com/drive/1XTcOalQEPbsQq2DJnpHOgKpD_KBaOsQp?usp=sharing)
 
 Scott chat links:
 * [Pod.Cast documentation](https://github.com/orcasound/orcadata/wiki/Pod.Cast-data-archive)
