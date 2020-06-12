@@ -36,7 +36,7 @@ Scott thot: Two experiment ideas to seek an answer --
 2) Go back to WAV files in training (e.g. Pod.Cast rounds) and convert WAV samples to mp3, then re-run model... Ask Val for ideas, too...
 
 
-**Kunal goals: **
+**Kunal goals:**
 * VGG may be best, but also trying ResNet and convolution 2D model
 * Jesse: look at how to make code reusable (e.g. Orca), Kunal will convert from collab to to Python scripts…
 * Valentina: Add markdown cells to document code (including organizing packages), and even images
