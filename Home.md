@@ -2,6 +2,15 @@ Welcome to the orcagsoc wiki!
 
 # 2020
 
+## Handy links
+
+* [Joint proposal](https://docs.google.com/document/d/1FryIlGX1HGUFy5yfp1cAl1npr2k6fEEw95KyJjulpXE/edit#)
+* [Trello board](https://trello.com/b/hZ5AWtMS/gsoc2020orcasound)
+* [Slack channel](https://orcasound.slack.com/archives/CU1G34LHX)
+* [Diego’s original proposal]()
+* [Kunal’s original proposal]()
+
+
 ## Meeting procedures
 
 1) Report progress on goals from last week
@@ -9,6 +18,50 @@ Welcome to the orcagsoc wiki!
 3) Set new goals for next week
 
 ## Meeting synopses
+
+### 6/19/20 Friday GSoC call (10-11:30 Pacific)
+
+**Diego report**
+* Pytest implemented; tabling test of click for later (via Praful)
+* enabled extension on backend
+* tested on edge browser (fixed bug), now works on Firefox & Chrome
+* added code snippet to handle expertise tag
+* deployed backend on Heroku, front end to Github pages
+* Github admin needs to publish
+* Using Postman and PGadmin
+
+**Diego goals**
+* Valentina: add documentation to show how Heroku set-up and how to deploy Flask app on linux and docker
+* Jesse: document API, including end points
+* Charting libraries (8 default charts; will work with dummy data first)
+  * Valentina: look at tensor board/chart (are ML measures useful for expert users (scientists like Hannah), or could they be simplified for general audience?
+  * Grids to analyze/verify confusion matrix results (e.g. true vs false positives)
+  * Valentina: plot model performance over time (choose 1 score to track during internal validation, e.g. for each epoch)
+* Table for 2 weeks: Javascript testing. Scott suggestion: ask Praful for Thurs hack group invite & timing (to jumpstart JS testing next week, and/or following week)
+
+
+**Kunal report**
+* working on documentation
+* Resnet 412 models, VGG16, Inception
+* Has not used WHOI data, only podcast round 2 & 3
+* Discussed pre-training on WHOI data vs other orca labeled data
+
+Scott: in anticipation of experiments with different combinations of orca training data, add to orcadata wiki the size of related data sets (with links to them)?
+
+* OrcaCNN (Alaskan residents)
+* OrcaSPOT (NRKWs with data from Orchive)
+* OBI Lime Kiln data (SRKWs)
+
+**Kunal goals**
+* Valentina: start looking into and documenting formats for importing/exporting models and performance comparisons (open source formats? HD55?)
+* Valentina: plot model performance over time (choose 1 score to track during internal validation, e.g. for each epoch)
+* Jesse: create a callback for checkpoints, but also an accuracy threshold (stop training if accuracy > 0.95)
+* Valentina: do a little more tuning, but main reason for over-fitting is that we need more data…
+* Jesse: ~70% access is a good place to start, then try to improve through active learning process
+* Valentina: do you have more negatives that you haven’t used for training? If so, does the model suggest that some are “interesting” -- possibly ones that are near your decision boundary?
+* Kunal: All Orcasound negatives have been used in training, but Ketos background sounds (from NRKWs) might be a possibility
+* Scott: Let me know if Google Cloud services help with Colab logistics. This week Beam Reach (my social purpose corp) was granted k credits that need to be used in next year...
+
 
 ### 6/12/20 Friday GSoC call (10-11:15 Pacific)
 
@@ -39,15 +92,14 @@ Scott thot: Two experiment ideas to seek an answer --
 
 **Kunal goals:**
 * VGG may be best, but also trying ResNet and convolution 2D model
-* Jesse: look at how to make code reusable (e.g. Orca), Kunal will convert from collab to to Python scripts…
+* Jesse: look at how to make code reusable (e.g. Orca), Kunal will convert from colab to to Python scripts…
 * Valentina: Add markdown cells to document code (including organizing packages), and even images
 * Abhishek: For next notebook, add subsections in notebook and a top-level README
 
 **Diego report:**
-* Added Bigg’s to classification UI
+* Added Bigg’s KWs to classification UI
 * Added option to indicate experience level of labeler
 * Table of labels, including mp3 filename, label, and user experience level
-
 
 **Diego goals:**
 * Test GUI with Kunal’s processed data (e.g. put it in S3 bucket)
