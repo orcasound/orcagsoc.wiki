@@ -7,9 +7,7 @@ Welcome to the orcagsoc wiki!
 * [Joint proposal](https://docs.google.com/document/d/1FryIlGX1HGUFy5yfp1cAl1npr2k6fEEw95KyJjulpXE/edit#)
 * [Trello board](https://trello.com/b/hZ5AWtMS/gsoc2020orcasound)
 * [Slack channel](https://orcasound.slack.com/archives/CU1G34LHX)
-* [Diego’s original proposal]()
-* [Kunal’s original proposal]()
-
+* [AI for Orcas project](http://www.orcasound.net/portfolio/ai-for-orcas-open-bioacoustic-data-science/), including GSoC 2020 blog posts
 
 ## Meeting procedures
 
