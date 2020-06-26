@@ -19,7 +19,7 @@ Welcome to the orcagsoc wiki!
 
 ### 6/26/20 Friday GSoC call (10-11:15 Pacific)
 
-**Kunal**
+**Kunal's update**
 * Working on Valentina’s guidance
   * ROC (0.83, 0.2)
   * Precision, recall plot
@@ -29,7 +29,7 @@ Welcome to the orcagsoc wiki!
   * Error/exception above 1 batch in Tensorboard
   * Abhishek will help troubleshoot via DM
 
-**Diego** 
+**Diego's update** 
 * Documenting API (orcagsoc/tree/feature/statistics/api)
 * Added date in order to plot # sounds validated
   * Idea of tracking speed of labeler (future feature when/if gamification is used to motivate citizen scientists?)
@@ -49,7 +49,7 @@ Plot idea for machine learning scientists: spread or distribution of prediction 
   * * Jesse: Maybe good to indicate confidence for each prediction, or whether a threshold is met or not
 
 
-**SV updates & questions:**
+**Scott's updates & questions:**
 * When/if to utilize Dan/Hannah data this summer, as well as iteratively improving Abhishek’s model and training/test data?
 * Do either of you need more feedback from me, e.g. user feature specification and priority in the Trello board?
 * How did Pod.Cast team choose the format of the tsv files and organization of the tar balls?
