@@ -17,6 +17,59 @@ Welcome to the orcagsoc wiki!
 
 ## Meeting synopses
 
+### 6/26/20 Friday GSoC call (10-11:15 Pacific)
+
+**Kunal**
+* Working on Valentina’s guidance
+  * ROC (0.83, 0.2)
+  * Precision, recall plot
+* Jesse: Prepare to automate the active learning
+  * Use Rparse, or new libraries like Click (more efficient than Rparse)or Typer (requires Python versions) to create Command Line Interface
+* Blocking:
+  * Error/exception above 1 batch in Tensorboard
+  * Abhishek will help troubleshoot via DM
+
+**Diego** 
+* Documenting API (orcagsoc/tree/feature/statistics/api)
+* Added date in order to plot # sounds validated
+  * Idea of tracking speed of labeler (future feature when/if gamification is used to motivate citizen scientists?)
+  * Idea of tracking evolution of model performance along with # of sounds validated (possibly on same time-series graph?)
+    * Valentina: Tensorboard has examples of how to plot increase in performance
+    * Valentina: consider a version control (service?) to store model parameter evolution
+    * Jesse: save to Drive or S3 Bucket (otherwise Colab resources will be exceeded)
+
+**General discussion**
+* Kunal: looking ahead, after a few rounds of active learning, could we use a much larger non-validated set of predictions to train in subsequent rounds?
+* Jesse: that is done but it is preferable to validate at least some of the predictions
+* Valentina: Ming used algorithm to get predictions of Beluga signals, then fed training data to deep learning model; other examples of good practice may be found in click detection literature.
+* Valentina: 
+Plot idea for machine learning scientists: spread or distribution of prediction probabilities or scores for each sample (e.g. lots of 0s and 1s with nothing in the middle) to show over-fitting vs confidence...
+* Ideas for other (domain expert or data owner) user options:
+  * Scott: Maybe specify what portion of your data set you want to validate during each active learning iteration?
+  * * Jesse: Maybe good to indicate confidence for each prediction, or whether a threshold is met or not
+
+
+**SV updates & questions:**
+* When/if to utilize Dan/Hannah data this summer, as well as iteratively improving Abhishek’s model and training/test data?
+* Do either of you need more feedback from me, e.g. user feature specification and priority in the Trello board?
+* How did Pod.Cast team choose the format of the tsv files and organization of the tar balls?
+* How different are the Pod.Cast label format and metadata from other training data sets (in bioacoustics, generally)?
+* DFO meeting #1 synopsis
+  * Oliver would like to join call on 2nd Fri in July
+  * DFO wants differentiation between ecotypes (SRKWs and Bigg’s)
+* Are there any/many Biggs signals in the OrcaCNN data set?
+  * Abhishek: maybe, but if so very few
+  * Jesse/Abhishek: general stats/format of OrcaCNN data/labels? 
+    * About 2000 KW labels (Abhishek generated samples; Dan provided small test set)
+    * Humpback train/test data from Monterey Bay (GPL-like usage, so not fully open)
+
+
+
+
+
+
+
+
 ### 6/19/20 Friday GSoC call (10-11:30 Pacific)
 
 **Diego report**
