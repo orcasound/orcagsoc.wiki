@@ -35,7 +35,11 @@ Welcome to the orcagsoc wiki!
   * Idea of tracking speed of labeler (future feature when/if gamification is used to motivate citizen scientists?)
   * Idea of tracking evolution of model performance along with # of sounds validated (possibly on same time-series graph?)
     * Valentina: Tensorboard has examples of how to plot increase in performance
+       * here is an example of a sort of 3D plot that I referred to:
+[https://jhui.github.io/2017/03/12/TensorBoard-visualize-your-learning/](https://jhui.github.io/2017/03/12/TensorBoard-visualize-your-learning/)
     * Valentina: consider a version control (service?) to store model parameter evolution
+       * [Data Version Control](https://dvc.org/)
+         
     * Jesse: save to Drive or S3 Bucket (otherwise Colab resources will be exceeded)
 
 **General discussion**
