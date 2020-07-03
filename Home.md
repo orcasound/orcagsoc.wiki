@@ -17,6 +17,27 @@ Welcome to the orcagsoc wiki!
 
 ## Meeting synopses
 
+
+### 7/3/20 Friday GSoC call (10-11 Pacific; Kunal, Diego, Jesse, Abhishek, Val, Scott, Hannah)
+
+**Kunal update**
+* Working on model, scripts
+* Confirmed Jesse's question: you have basic model ready, and scripts to run model from command line
+* Scott asked if first unlabeled data have been chosen: Kunal will work with Scott to prioritize an event from Scott's spreadsheet of labeling candidates; we decided an S3 bucket like the Acoustic Sandbox would be a good place to store the un/labeled audio data, at least initially
+* Jesse asked Kunal to polish up scripts, then share for feedback.
+
+**Diego update**
+* Implemented performance metric as function of active learning training period (showed new plot, but hasn't pushed to Github yet)
+* Published blog post
+* Gave current UI tour to Hannah+
+  * Hannah mentioned main classification task for AK as orca or not
+  * But subsequent classifications that would be useful include: orca vs humpback vs boat, and then within orca -- resident vs general transient vs AT1 (unique sounding) calls
+
+**General notes & discussion**
+* Thanks to all for completing first GSoC evaluations on time (due today 11 Pacific)
+* Oliver of Meridian plans to join next Friday
+
+
 ### 6/26/20 Friday GSoC call (10-11:15 Pacific)
 
 **Kunal's update**
