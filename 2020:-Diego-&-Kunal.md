@@ -10,7 +10,20 @@
   * Blog posts
   * Technical documentation (wiki page)
 
-## Mentors
+## Mentor team
+
+* Valentina Staneva (University of Washington, eScience Institute)
+* Jesse Lopez (Axiom Data Science)
+* Val Veirs (Beam Reach)
+* Scott Veirs (Beam Reach)
+
+For more info, see the [Orcasound Hacker Hall of Fame](http://www.orcasound.net/hacker-hall-of-fame/).
+
+**Advisors:**
+
+* Abhishek Singh (Google Summer of Code 2019 alum)
+* Dan Olsen (North Gulf Oceanic Society)
+* Hannah Meyers (University of Alaska)
 
 ## Handy links
 
