@@ -22,4 +22,20 @@
 
 ## Mentors
 
+## Mentor team
+
+* Paul Cretu (Jotengine+)
+* Valentina Staneva (University of Washington, eScience Institute)
+* Jesse Lopez (Axiom Data Science)
+* Val Veirs (Beam Reach)
+* Kunal Mehta (2020 Orcasound GSoC student)
+* Scott Veirs (Beam Reach)
+* Brendan Thatcher (Orcasound UX lead)
+* Ty Crisafulli (Google)
+
+For more info, see the [Orcasound Hacker Hall of Fame](http://www.orcasound.net/hacker-hall-of-fame/).
+
+**Advisors:**
+* Steve Hicks (Einhorn Engineering)
+
 ## Handy links
