@@ -12,7 +12,7 @@
   * Blog posts
     - [GitHub Actions for orcas, month #1](https://www.orcasound.net/2021/07/14/github-actions-for-orcas-month-1/)
     - [GitHub Actions for orcas, month #2](https://www.orcasound.net/2021/08/08/github-actions-for-orcas-month-2/)
-  * Technical documentation (wiki page, repo, PR, etc links)
+  * Technical documentation ([wiki page](https://github.com/orcasound/orca-action-workflow/wiki/GSoC-2021-project-report/))
 
 * [Isabella Macchiavello](https://github.com/imacchiavello) / [Changing the frontend of OrcaSound](https://summerofcode.withgoogle.com/projects/#6556008836497408)
   * Blog posts
