@@ -12,19 +12,19 @@
   * Blog posts
     - [GitHub Actions for orcas, month #1](https://www.orcasound.net/2021/07/14/github-actions-for-orcas-month-1/)
     - [GitHub Actions for orcas, month #2](https://www.orcasound.net/2021/08/08/github-actions-for-orcas-month-2/)
-  * Technical documentation (wiki page)
+  * Technical documentation (wiki page, repo, PR, etc links)
 
 * [Isabella Macchiavello](https://github.com/imacchiavello) / [Changing the frontend of OrcaSound](https://summerofcode.withgoogle.com/projects/#6556008836497408)
   * Blog posts
     - [My experience as a frontend developer at Orcasound for GSoC](https://www.orcasound.net/2021/07/15/my-experience-as-a-frontend-developer-at-orcasound-for-gsoc/)
     - [Using Next.Js to build Orcasound Content Site](https://www.orcasound.net/2021/08/05/using-next-js-to-build-orcasound-content-site/)
-  * Technical documentation (wiki page)
+  * Technical documentation (wiki page, repo, PR, etc links)
 
 * [Jose Giraldo](https://github.com/wetdog) / [Sounds similar for me: Using open embeddings to improve sampling on OrcaAL Tool](https://summerofcode.withgoogle.com/projects/#5544745767534592)
   * Blog posts
     - [Beginning the summer with the sea sounds](https://www.orcasound.net/2021/07/15/beginning-the-summer-with-the-sea-sounds/)
     - [Similarity and representation, another month of embedding experimentation](https://www.orcasound.net/2021/08/07/similarity-and-representation-another-month-of-embedding-experimentation/)
-  * Technical documentation (wiki page)
+  * Technical documentation (wiki page, repo, PR, etc links)
 
 ## Mentors
 
