@@ -24,7 +24,7 @@
   * Blog posts
     - [Beginning the summer with the sea sounds](https://www.orcasound.net/2021/07/15/beginning-the-summer-with-the-sea-sounds/)
     - [Similarity and representation, another month of embedding experimentation](https://www.orcasound.net/2021/08/07/similarity-and-representation-another-month-of-embedding-experimentation/)
-  * Technical documentation (wiki page, repo, PR, etc links)
+  * Technical documentation ([wiki page](https://github.com/orcasound/orca-embeddings/wiki/GSoC-2021-Final-report))
 
 ## Mentors
 
