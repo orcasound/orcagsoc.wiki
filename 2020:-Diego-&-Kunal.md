@@ -1,6 +1,4 @@
-# 2020
-
-## Students
+# Students
 
 * Kunal Mehta
   * Blog posts
@@ -10,7 +8,7 @@
   * Blog posts
   * Technical documentation (wiki page)
 
-## Mentor team
+# Mentor team
 
 * Valentina Staneva (University of Washington, eScience Institute)
 * Jesse Lopez (Axiom Data Science)
@@ -25,23 +23,23 @@ For more info, see the [Orcasound Hacker Hall of Fame](http://www.orcasound.net/
 * Dan Olsen (North Gulf Oceanic Society)
 * Hannah Meyers (University of Alaska)
 
-## Handy links
+# Handy links
 
 * [Joint proposal](https://docs.google.com/document/d/1FryIlGX1HGUFy5yfp1cAl1npr2k6fEEw95KyJjulpXE/edit#)
 * [Trello board](https://trello.com/b/hZ5AWtMS/gsoc2020orcasound)
 * [Slack channel](https://orcasound.slack.com/archives/CU1G34LHX)
 * [AI for Orcas project](http://www.orcasound.net/portfolio/ai-for-orcas-open-bioacoustic-data-science/), including GSoC 2020 blog posts
 
-## Meeting procedures
+# Meeting procedures
 
 1) Report progress on goals from last week
 2) Discuss any blocking issues or strategic decisions (e.g. upcoming scheduled events, code reviews, etc.)
 3) Set new goals for next week
 
-## Meeting synopses
+# Meeting synopses
 
 
-### 7/3/20 Friday GSoC call (10-11 Pacific; Kunal, Diego, Jesse, Abhishek, Val, Scott, Hannah)
+## 7/3/20 Friday GSoC call (10-11 Pacific; Kunal, Diego, Jesse, Abhishek, Val, Scott, Hannah)
 
 **Kunal update**
 * Working on model, scripts
@@ -61,7 +59,7 @@ For more info, see the [Orcasound Hacker Hall of Fame](http://www.orcasound.net/
 * Oliver of Meridian plans to join next Friday
 
 
-### 6/26/20 Friday GSoC call (10-11:15 Pacific)
+## 6/26/20 Friday GSoC call (10-11:15 Pacific)
 
 **Kunal's update**
 * Working on Valentina’s guidance
@@ -118,7 +116,7 @@ Plot idea for machine learning scientists: spread or distribution of prediction 
 
 
 
-### 6/19/20 Friday GSoC call (10-11:30 Pacific)
+## 6/19/20 Friday GSoC call (10-11:30 Pacific)
 
 **Diego report**
 * Pytest implemented; tabling test of click for later (via Praful)
@@ -162,7 +160,7 @@ Scott: in anticipation of experiments with different combinations of orca traini
 * Scott: Let me know if Google Cloud services help with Colab logistics. This week Beam Reach (my social purpose corp) was granted k credits that need to be used in next year...
 
 
-### 6/12/20 Friday GSoC call (10-11:15 Pacific)
+## 6/12/20 Friday GSoC call (10-11:15 Pacific)
 
 **Mentor thoughts on process for weekly Friday meetings?**
 Jesse: report on progress, blocking issues 
@@ -208,7 +206,7 @@ Scott thot: Two experiment ideas to seek an answer --
 * Diego: Heroku is easier (Github integration vs ssh from Ubuntu instance), but is more expensive
 
 
-### 6/5/20 Friday GSoC call (#1)
+## 6/5/20 Friday GSoC call (#1)
 
 **Diego updates: **
 -- UI branch w/ J,K,L and no orca categories (bird, ship…)
@@ -230,7 +228,7 @@ Val:
 
 
 
-### 5/20/20 Weekly Wednesday meet-up
+## 5/20/20 Weekly Wednesday meet-up
 
 Kunal, Val, and Scott discussed [Kunal's initial call modeling efforts]() training with Podcast round 3 set and [Val's latest pre-processing approaches](https://github.com/orcasound/orcadata/tree/master/WAVprocessor_Val/ProcessWAVsForCalls).
 
