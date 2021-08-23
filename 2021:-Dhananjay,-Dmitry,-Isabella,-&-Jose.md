@@ -1,6 +1,4 @@
-# 2021
-
-## Students
+# Students
 
 * [Dhananjay Purohit](https://github.com/DhananjayPurohit) / [Improve site architecture and add features to the Orcamap](https://summerofcode.withgoogle.com/projects/#4921885046865920)
   * Blog posts
@@ -26,9 +24,9 @@
     - [Similarity and representation, another month of embedding experimentation](https://www.orcasound.net/2021/08/07/similarity-and-representation-another-month-of-embedding-experimentation/)
   * Technical documentation ([wiki page](https://github.com/orcasound/orca-embeddings/wiki/GSoC-2021-Final-report))
 
-## Mentors
+# Mentors
 
-## Mentor team
+# Mentor team
 
 * [Paul Cretu](https://github.com/paulcretu) (Jotengine+)
 * [Valentina Staneva](https://github.com/valentina-s) (University of Washington, eScience Institute)
@@ -44,4 +42,4 @@ For more info, see the [Orcasound Hacker Hall of Fame](http://www.orcasound.net/
 **Advisors:**
 * [Steve Hicks](https://github.com/mcshicks) (Einhorn Engineering)
 
-## Handy links
+# Handy links
