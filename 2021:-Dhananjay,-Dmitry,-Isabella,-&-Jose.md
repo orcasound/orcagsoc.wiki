@@ -6,7 +6,7 @@
   * Blog posts
     - [Centralized notification system for listeners with different needs](https://www.orcasound.net/2021/07/14/centralized-notification-system-for-listeners-different-needs-month-1/)
     - [7 weeks of implementing notification pipeline](https://www.orcasound.net/2021/08/08/7-weeks-of-implementing-notification-pipeline/)
-  * Technical documentation ([wiki page](https://github.com/orcasound/orcasite/wiki/GSoC'21))
+  * Technical documentation ([wiki page](https://github.com/orcasound/orcasite/wiki/Improve-site-architecture-and-add-features-(GSoC-2021)))
 
 * [Dmitry Volodin](https://github.com/Molkree) / [Github Actions Workflows for Scheduled Algorithm Deployment](https://summerofcode.withgoogle.com/projects/#6046796926681088)
   * Blog posts
@@ -18,7 +18,7 @@
   * Blog posts
     - [My experience as a frontend developer at Orcasound for GSoC](https://www.orcasound.net/2021/07/15/my-experience-as-a-frontend-developer-at-orcasound-for-gsoc/)
     - [Using Next.Js to build Orcasound Content Site](https://www.orcasound.net/2021/08/05/using-next-js-to-build-orcasound-content-site/)
-  * Technical documentation (wiki page, repo, PR, etc links)
+  * Technical documentation ([wiki page](https://github.com/orcasound/orcasite/wiki/Building-Orcasound-Content-Site-for-GSoC-2021))
 
 * [Jose Giraldo](https://github.com/wetdog) / [Sounds similar for me: Using open embeddings to improve sampling on OrcaAL Tool](https://summerofcode.withgoogle.com/projects/#5544745767534592)
   * Blog posts
