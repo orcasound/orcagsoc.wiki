@@ -10,18 +10,20 @@
 
 # Mentor team
 
-* Valentina Staneva (University of Washington, eScience Institute)
-* Jesse Lopez (Axiom Data Science)
-* Val Veirs (Beam Reach)
-* Scott Veirs (Beam Reach)
+* Valentina Staneva (University of Washington, eScience Institute) -- machine learning & data visualization
+* Jesse Lopez (Axiom Data Science) -- computational data science & machine learning
+* Val Veirs (Beam Reach) -- Orcasound Lab hydrophone host, machine learning & noise analysis
+* Scott Veirs (Beam Reach) -- Orcasound coordinator, marine bioacoustics
 
 For more info, see the [Orcasound Hacker Hall of Fame](http://www.orcasound.net/hacker-hall-of-fame/).
 
 **Advisors:**
 
-* Abhishek Singh (Google Summer of Code 2019 alum)
-* Dan Olsen (North Gulf Oceanic Society)
-* Hannah Meyers (University of Alaska)
+* Abhishek Singh (Google Summer of Code 2019 alum; final year Computer Science & Engineering student at NIT Durgapur, India/ GSoC’19 at ESIP)
+* Dan Olsen (North Gulf Oceanic Society) -- killer whale bioacoustics
+* Hannah Meyers (University of Alaska) -- marine biology
+* Paul Cretu (Freelance software dev) -- lead Orcasound/orcasite dev for v1 UI
+* Shima Abadi, Univ. Washington Mechanical Engineering (acoustical oceanography & machine learning)
 
 # Handy links
 
