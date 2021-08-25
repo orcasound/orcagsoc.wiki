@@ -1,29 +1,39 @@
 # Students
 
 * Kunal Mehta
-  * Blog posts
-  * Technical documentation (wiki page)
+  * Blog posts: Detection of Orca calls using Active Learning
+    * [GSoC progress report #1](https://www.orcasound.net/2020/07/03/detection-of-orca-calls-using-active-learning/)
+    * [GSoC progress report #2](https://www.orcasound.net/2020/08/02/detection-of-orca-calls-using-active-learning-gsoc-progress-report-2/)
+    * [GSoC progress report #3](https://www.orcasound.net/2020/08/26/detection-of-orca-calls-using-active-learning-gsoc-progress-report-3/)
+  * Technical documentation
+    * [OrcaAL project page at ai4orcas.net](https://ai4orcas.net/portfolio/orca-al/)
+    * [Orca AL SRKW call model research repo](https://github.com/orcasound/orcaal-research)
 
 * Diego Rodriguez
   * Blog posts
-  * Technical documentation (wiki page)
+    * [GSoC’s active learning tool: progress after 1 month](https://www.orcasound.net/2020/07/01/gsocs-active-learning-tool-progress-after-1-month/)
+    * [Two months listening and learning about orca sounds](https://www.orcasound.net/2020/08/02/two-months-as-a-gsoc-participant-with-orcasound/)
+    * [My Journey as a Google Summer of Code participant with Orcasound](https://www.orcasound.net/2020/08/26/my-journey-as-a-google-summer-of-code-participant-with-orcasound/)
+  * Technical documentation
+    * [OrcaAL project page at ai4orcas.net](https://ai4orcas.net/portfolio/orca-al/)
+    * [Orca AL web app repo](https://github.com/orcasound/orcaal)
 
 # Mentor team
 
-* Valentina Staneva (University of Washington, eScience Institute) -- machine learning & data visualization
-* Jesse Lopez (Axiom Data Science) -- computational data science & machine learning
-* Val Veirs (Beam Reach) -- Orcasound Lab hydrophone host, machine learning & noise analysis
-* Scott Veirs (Beam Reach) -- Orcasound coordinator, marine bioacoustics
+* [Valentina Staneva](https://escience.washington.edu/people/valentina-staneva/) (University of Washington, eScience Institute) -- machine learning & data visualization
+* [Jesse Lopez](https://www.linkedin.com/in/yosoyjay/) (Axiom Data Science) -- computational data science & machine learning
+* [Val Veirs](https://www.coloradocollege.edu/academics/dept/environmentalprogram/people/profile.html?person=veirs_val_r) (Beam Reach) -- Orcasound Lab hydrophone host, machine learning & noise analysis
+* [Scott Veirs](https://www.linkedin.com/in/beamreach/) (Beam Reach) -- Orcasound coordinator, marine bioacoustics
 
 For more info, see the [Orcasound Hacker Hall of Fame](http://www.orcasound.net/hacker-hall-of-fame/).
 
 **Advisors:**
 
-* Abhishek Singh (Google Summer of Code 2019 alum; final year Computer Science & Engineering student at NIT Durgapur, India/ GSoC’19 at ESIP)
-* Dan Olsen (North Gulf Oceanic Society) -- killer whale bioacoustics
-* Hannah Meyers (University of Alaska) -- marine biology
-* Paul Cretu (Freelance software dev) -- lead Orcasound/orcasite dev for v1 UI
-* Shima Abadi, Univ. Washington Mechanical Engineering (acoustical oceanography & machine learning)
+* [Abhishek Singh](https://zer-0-ne.github.io/) (Google Summer of Code 2019 alum; final year Computer Science & Engineering student at NIT Durgapur, India/ GSoC’19 at ESIP)
+* [Dan Olsen](http://www.whalesalaska.org/team.htm) (North Gulf Oceanic Society) -- killer whale bioacoustics
+* [Hannah Meyers](http://www.whalesalaska.org/team.htm) (University of Alaska) -- marine biology
+* [Paul Cretu](https://www.linkedin.com/in/paulcretu/) (Freelance software dev) -- lead Orcasound/orcasite dev for v1 UI
+* [Shima Abadi](https://sites.google.com/a/uw.edu/abadi/), Univ. Washington Mechanical Engineering (acoustical oceanography & machine learning)
 
 # Handy links
 
