@@ -6,10 +6,10 @@ Please feel free to use this space to facilitate the development of open-source 
 
 Student blog posts that offer advice, tips, and resources for folks who are new to open source and/or the Orcasound community:
 
-* [What I learned as a GSoC student working with Orcasound](https://www.orcasound.net/2021/09/10/what-i-learned-as-a-gsoc-student-working-with-orcasound/) (9/10/2021) by Isabella macchiavello
-* [My experience as a Google Summer of Code student with Orcasound](https://www.orcasound.net/2021/09/10/my-experience-as-a-google-summer-of-code-student-with-orcasound/) (9/10/2021) by Dhananjay Purohit
-* [GitHub Actions for orcas, month #3](https://www.orcasound.net/2021/09/14/github-actions-for-orcas-month-3/) (9/14/2021) by Dmitry Volodin
-* [Late summer reflections on GSOC participation @Orcasound](https://www.orcasound.net/2021/09/14/late-summer-reflections-on-gsoc-participation-orcasound/) (9/14/2021) by Jose Giraldo
+* [What I learned as a GSoC student working with Orcasound](https://www.orcasound.net/2021/09/10/what-i-learned-as-a-gsoc-student-working-with-orcasound/) (9/10/2021) by [Isabella Macchiavello](https://github.com/imacchiavello)
+* [My experience as a Google Summer of Code student with Orcasound](https://www.orcasound.net/2021/09/10/my-experience-as-a-google-summer-of-code-student-with-orcasound/) (9/10/2021) by [Dhananjay Purohit](https://github.com/DhananjayPurohit)
+* [GitHub Actions for orcas, month #3](https://www.orcasound.net/2021/09/14/github-actions-for-orcas-month-3/) (9/14/2021) by [Dmitry Volodin](https://github.com/Molkree)
+* [Late summer reflections on GSOC participation @Orcasound](https://www.orcasound.net/2021/09/14/late-summer-reflections-on-gsoc-participation-orcasound/) (9/14/2021) by [Jose Giraldo](https://github.com/wetdog)
 
 ## History
 
