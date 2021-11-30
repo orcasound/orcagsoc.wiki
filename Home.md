@@ -13,6 +13,10 @@ Student blog posts that offer advice, tips, and resources for folks who are new 
 
 ## Advice and resources from mentors
 
+### [Software best practices: ASA tutorial](https://docs.google.com/presentation/d/1yJnOsuTIMvHnWNJneBkiR_KhFKhNhIjdrdXpyYLzHFg/edit#slide=id.g104ade0ee91_1_44)
+
+** By Valentina Staneva, Fábio Frazão, Wu-Jung Lee ** 
+
 Version control
 
 * [Software Carpentry: version control](https://v4.software-carpentry.org/vc/index.html)
