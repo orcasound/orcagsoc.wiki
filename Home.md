@@ -11,6 +11,19 @@ Student blog posts that offer advice, tips, and resources for folks who are new 
 * [GitHub Actions for orcas, month #3](https://www.orcasound.net/2021/09/14/github-actions-for-orcas-month-3/) (9/14/2021) by [Dmitry Volodin](https://github.com/Molkree)
 * [Late summer reflections on GSOC participation @Orcasound](https://www.orcasound.net/2021/09/14/late-summer-reflections-on-gsoc-participation-orcasound/) (9/14/2021) by [Jose Giraldo](https://github.com/wetdog)
 
+## Advice and resources from mentors
+
+Version control
+
+* [Software Carpentry: version control](https://v4.software-carpentry.org/vc/index.html)
+* [Project repository templates: cookie cutter](https://github.com/cookiecutter/cookiecutter)
+* [Atlassian git tutorials](https://www.atlassian.com/git/tutorials)
+* Git cheatsheet
+
+Style
+
+* Elements of Programming Style (1974, Fortran): advice still relevant today
+
 ## History
 
 Each of these wiki pages contains information about a particular year in which Orcasound was a host organization for GSoC. You'll find information about each summer's students, mentors, and meetings, along with technical project details and blog posts from each of the past students.
