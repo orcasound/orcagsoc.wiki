@@ -10,7 +10,7 @@ One you have your content ready, here's a step-by-step guide to posting:
 
 1. Ask your mentor to create a Wordpress account for you. They will need your email address.
 2. Go to [orcasound.net](https://orcasound.net) and scroll down until you find the link to the Login page (center column in the page footer).
-3. Select the Login link and then choose to login with email+password.
+3. Select the Login link and then choose to login with email+password (NOT the Wordpress.com button!).
 4. Enter your credentials.
 5. From the Wordpress menu on the left side of your dashboard, select "Posts" and then "Add New"
 6. Take the "block editor" tour if you're unfamiliar with it, Then add your catchy, strategic title.
