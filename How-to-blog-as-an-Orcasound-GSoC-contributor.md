@@ -18,7 +18,7 @@ One you have your content ready, here's a step-by-step guide to posting:
 8. Add your photo(s) or illustration(s) by inserting them and uploading them from your computer or linking via a URL
 9. On the right side of your editor, select the following *categories*: "Network News" and "Google Summer of Code" under Projects.
 10. In the same right-side post settings area, enter the following *tags*: "gsoc" and "gsoc2022"
-11. If you've added any images, in the safe settings area select a featured image.
+11. If you've added any images, in the Post settings area select a featured image. (This image will be shown at the top of your post and as a thumbnail in the recent posts list for the [Orcasound blog](https://orcasound.net/blog).
 12. If you are happy with your post, select "Publish" button in the top right of your editor UI.
 13. Contact one of your mentors or another Orcasound blog editor to review and publish your post!
 
