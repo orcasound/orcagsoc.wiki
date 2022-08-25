@@ -34,3 +34,4 @@ Each of these wiki pages contains information about a particular year in which O
 
 * [2020](https://github.com/orcasound/orcagsoc/wiki/2020:-Diego-&-Kunal)
 * [2021](https://github.com/orcasound/orcagsoc/wiki/2021:-Dhananjay,-Dmitry,-Isabella,-&-Jose)
+* [2022](https://github.com/orcasound/orcagsoc/wiki/2022:-Ambra,-Benjamin,-Devdoot,-&-Karan)
