@@ -4,4 +4,8 @@
 
 * [Devdoot Chatterjee](https://github.com/Devdoot57) 
 
-* [Karan Mishra](https://github.com/karan2704)
+* [Karan Mishra](https://github.com/karan2704) / [Stream External Hydrophones to Orcasound Website](https://summerofcode.withgoogle.com/programs/2022/projects/0ZB6Ifsx)
+     * Blogs
+         - [Making Hydrophone Data Accessible](https://www.orcasound.net/2022/08/04/making-hydrophone-data-accessible/)
+     * Technical Documentation ([link](https://gist.github.com/karan2704/1f1827728d9ad6d179dc9d09a970de8e))
+     * Primary Mentors: Stephen Hicks, Scott Veirs, Valentina Staneva, Val Veirs
