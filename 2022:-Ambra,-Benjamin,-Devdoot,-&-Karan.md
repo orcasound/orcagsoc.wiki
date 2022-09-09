@@ -8,4 +8,4 @@
      * Blogs
          - [Making Hydrophone Data Accessible](https://www.orcasound.net/2022/08/04/making-hydrophone-data-accessible/)
      * Technical Documentation ([link](https://gist.github.com/karan2704/1f1827728d9ad6d179dc9d09a970de8e))
-     * Primary Mentors: Stephen Hicks, Scott Veirs, Valentina Staneva, Val Veirs
+     * Primary Mentors: Steve Hicks, Scott Veirs, Valentina Staneva, Val Veirs
