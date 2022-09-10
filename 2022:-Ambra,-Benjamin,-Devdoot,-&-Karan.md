@@ -2,6 +2,7 @@
 
 * [Benjamin Chew](https://github.com/Benjamintdk) / [Streamlining OrcaAL tool](https://summerofcode.withgoogle.com/programs/2022/projects/b5DkDRJR)
      * Blogs
+         - [Improving the OrcaAL tool](https://www.orcasound.net/2022/08/10/improving-the-open-source-orca-active-learning-orcaal-bioacoustic-labeling-tool/)     
      * Technical Documentation ([link](https://github.com/Benjamintdk/orcaal/wiki/GSoC'22-final-report))
      * Primary Mentors: Valentina Staneva, Scott Veirs, Val Veirs, Paul Nguyen, Jesse Lopez
 
