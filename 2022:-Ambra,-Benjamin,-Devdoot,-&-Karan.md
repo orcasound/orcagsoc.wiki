@@ -1,6 +1,9 @@
 * [Ambra Jin](https://github.com/TGAmbra)
 
-* [Benjamin Chew](https://github.com/Benjamintdk)
+* [Benjamin Chew](https://github.com/Benjamintdk) / [Streamlining OrcaAL tool](https://summerofcode.withgoogle.com/programs/2022/projects/b5DkDRJR)
+     * Blogs
+     * Technical Documentation
+     * Primary Mentors: Valentina Staneva, Scott Veirs, Val Veirs, Paul Nguyen, Jesse Lopez
 
 * [Devdoot Chatterjee](https://github.com/Devdoot57) 
 
