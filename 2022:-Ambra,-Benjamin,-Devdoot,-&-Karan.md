@@ -2,7 +2,7 @@
 
 * [Benjamin Chew](https://github.com/Benjamintdk) / [Streamlining OrcaAL tool](https://summerofcode.withgoogle.com/programs/2022/projects/b5DkDRJR)
      * Blogs
-     * Technical Documentation
+     * Technical Documentation ([link](https://github.com/Benjamintdk/orcaal/wiki/GSoC'22-final-report))
      * Primary Mentors: Valentina Staneva, Scott Veirs, Val Veirs, Paul Nguyen, Jesse Lopez
 
 * [Devdoot Chatterjee](https://github.com/Devdoot57) 
