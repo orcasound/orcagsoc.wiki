@@ -6,7 +6,11 @@
      * Technical Documentation ([link](https://github.com/Benjamintdk/orcaal/wiki/GSoC'22-final-report))
      * Primary Mentors: Valentina Staneva, Scott Veirs, Val Veirs, Paul Nguyen, Jesse Lopez
 
-* [Devdoot Chatterjee](https://github.com/Devdoot57) 
+* [Devdoot Chatterjee](https://github.com/Devdoot57) / [Multimodal Sound Monitoring](https://summerofcode.withgoogle.com/programs/2022/projects/BBXVHG68)
+     * Blogs
+         - [Building a bioacoustic source separator to detect orca vocals](https://www.orcasound.net/2022/08/12/building-a-bioacoustic-source-separator-to-detect-orca-vocals/)
+     * Technical Documentation ([link](https://github.com/orcasound/acoustic-separation/wiki/Bioacoustic-Source-Separator/1a0e95f4573e4e61542685d0cc5e3a3dee9237cd))
+     * Primary Mentors: Scott Veirs, Praful Mathur, Paul Nguyen HD, Val Veirs, Jesse
 
 * [Karan Mishra](https://github.com/karan2704) / [Stream External Hydrophones to Orcasound Website](https://summerofcode.withgoogle.com/programs/2022/projects/0ZB6Ifsx)
      * Blogs
