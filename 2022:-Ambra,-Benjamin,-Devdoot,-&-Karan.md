@@ -1,5 +1,8 @@
-* [Ambra Jin](https://github.com/TGAmbra)
-
+* [Ambra Jin](https://github.com/TGAmbra)/ [Multimodal Sound Monitoring](https://summerofcode.withgoogle.com/programs/2022/projects/iCAlQpNK)
+    * Blogs
+         - [Orca call analysis for acoustic sound separation](https://www.orcasound.net/2022/08/01/how-to-write-your-first-blogpost-from-ambra/)
+     * Technical Documentation ([link](https://github.com/orcasound/acoustic-separation/wiki/Orca-call-analysis-for-acoustic-sound-separation/eb438925ea708f722f05e96b04f13bb05629d06c))
+     * Primary Mentors: Scott Veirs, Praful Mathur, Paul Nguyen HD, Val Veirs, Jesse
 * [Benjamin Chew](https://github.com/Benjamintdk) / [Streamlining OrcaAL tool](https://summerofcode.withgoogle.com/programs/2022/projects/b5DkDRJR)
      * Blogs
          - [Improving the OrcaAL tool](https://www.orcasound.net/2022/08/10/improving-the-open-source-orca-active-learning-orcaal-bioacoustic-labeling-tool/)     
