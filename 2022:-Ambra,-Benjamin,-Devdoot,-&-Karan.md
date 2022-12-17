@@ -1,4 +1,4 @@
-* [Ambra Jin](https://github.com/TGAmbra)/ [Multimodal Sound Monitoring](https://summerofcode.withgoogle.com/programs/2022/projects/iCAlQpNK)
+* [Ambra Jin](https://github.com/TGAmbra) / [Multimodal Sound Monitoring](https://summerofcode.withgoogle.com/programs/2022/projects/iCAlQpNK)
     * Blogs
          - [Orca call analysis for acoustic sound separation](https://www.orcasound.net/2022/08/01/how-to-write-your-first-blogpost-from-ambra/)
      * Technical Documentation ([link](https://github.com/orcasound/acoustic-separation/wiki/Orca-call-analysis-for-acoustic-sound-separation/eb438925ea708f722f05e96b04f13bb05629d06c))
